@@ -1,6 +1,6 @@
 {
-  "version": "0.10.0",
-  "versionCode": 10000,
-  "apk": "Ceneyra-Inner-0.10.0-10000-android-arm64.apk",
-  "sha256": "0b6a163b7c496d8aa47abb89f5006a687eab334d9e28d3fc7c595cb438c651e0"
+  "version": "0.11.0",
+  "versionCode": 11000,
+  "apk": "Ceneyra-Inner-0.11.0-11000-android-arm64.apk",
+  "sha256": "85221e254eb723da6d70198d34c5be331d43c379b2244d621dbad6a89425cc0d"
 }
