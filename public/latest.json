@@ -1,11 +1,11 @@
 {
-    "version":  "0.12.10",
-    "notes":  "Ceneyra Inner v0.12.10",
-    "pub_date":  "2026-12-23T11:55:11Z",
+    "version":  "0.12.11",
+    "notes":  "Ceneyra Inner v0.12.11",
+    "pub_date":  "2026-12-24T06:49:53Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkdLaXAzOFRzazRNQWpQVmZaMkpSQnN1QmIvZ0RMWTZSeHM0ZlhZOVFOUjVVaTFsOHJrNVB6RmM5UFNvK2Q2RjUrRFU5TVhFVzQwUHMvL0MwbWFCUFQ1NzBGVDZhVlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI2NTQyCWZpbGU6Q2VuZXlyYSBJbm5lcl8wLjEyLjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEyLjEwCnQ4V25SQlVoNERJaE8ySXN2MDBFZXRTL2p2L2ZkaElxODNBKzBjR1hIRmVFbWJkYmdFcnhYajl2b2Y5Y1MrZ0ZvbExmb08wM0ppSyt3ejJxRzlXUUJRPT0K",
-                                             "url":  "https://inner.ceneyra.com/Ceneyra-Inner-0.12.10-windows-x86_64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbkdLaXAzOFRzazNYdEVpZU9MTXp5YXg2eHU3aXQ5RjdzTnNCeDI5eWlxMXowem9aRkIxc1pTeU9EZTFZbEZSSUJXR0NIWU16aGFid3JKQkR5ZGFHbW9QUFZ6Y0UwMndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDk0OTc4CWZpbGU6Q2VuZXlyYSBJbm5lcl8wLjEyLjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEyLjExCjIyUFBKN21OTmd6bklYSEVldkhhWGRDb1BjYmRLTnRUZ3R0N3FJQjFERU1oNTc4Nlp2eDNlN3NEZm1zZnA0b0Fyd2h4djI3TkRsT3lVTU1ObDVrdkF3PT0K",
+                                             "url":  "https://inner.ceneyra.com/Ceneyra-Inner-0.12.11-windows-x86_64-setup.exe"
                                          }
                   }
 }
